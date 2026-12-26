@@ -1,3 +1,7 @@
+"a2print" is a script that makes it possible to print from AppleWin to PDF in Linux.
+This makes it possible to get output from The Print Shop that can be used to print
+on modern 2020s printers.
+
 Run "a2print" in a terminal window with the following command:
 
 ./a2print --no-print
